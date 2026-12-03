@@ -2,59 +2,56 @@
 
 # WotAURA ModPack
 
-Модпак для «Мира танков» LESTA и World of Tanks WG: выбор, установка и обновление модификаций в одном приложении.
+Выбор, установка и обновление модов для **LESTA** и **WG**.
 
-## Скачать
+**[⬇ Скачать WotAURA 2.6.15](https://github.com/lyprot99/WotAURA-ModPack/releases/latest)** · [Что нового — RU](news/2.6.15.ru.md) · [What's new — EN](news/2.6.15.en.md)
 
-**[Скачать WotAURA 2.6.15](https://github.com/lyprot99/WotAURA-ModPack/releases/latest)** · [Что нового — RU](news/2.6.15.ru.md) · [Release news — EN](news/2.6.15.en.md)
+Windows 10/11 · 64-бит · Интерфейс RU / EN
 
-Программа распространяется одним файлом — `WotAURA.exe`.
+## Быстрый старт
 
-При первом запуске программа размещается в `%LOCALAPPDATA%/WotAURA/application` и создаёт ярлык на рабочем столе. Обновления устанавливает отдельный обновлятор с проверкой размера и контрольной суммы; при неудачной проверке запуска восстанавливается предыдущая версия.
+1. Скачайте и запустите `WotAURA.exe`.
+2. Выберите LESTA или WG и папку игры.
+3. Закройте игру и лаунчер, выберите моды и начните установку.
 
-Переключатель **LESTA | WG** расположен под логотипом. Для каждой игры используются отдельные каталоги и файлы. Доступны русский и английский интерфейсы; язык выбирается в боковой панели.
+## Premium
 
 Все текущие собственные Premium-моды WotAURA доступны для поддерживаемой версии. Бесплатные моды не требуют Premium-подписки.
 
-Модпак проверяет выбранную игру и её поддерживаемую версию. При обязательном обновлении работа прежней версии ограничивается. Закрытие во время критических операций ожидает безопасного завершения или остановки и отката установки.
+[Подписка на Boosty](https://boosty.to/wotauramodpack) · [Бот для получения ключа](https://t.me/WotAURA_Key_bot) · [Условия подписки](SUBSCRIPTION_TERMS.ru.md)
 
-Поддерживаются Windows 10 и Windows 11 (64-битные).
+Перед оплатой проверьте условия тарифа и совместимость выбранных модов.
 
-## Как установить
+## Помощь и новости
 
-1. Скачайте `WotAURA.exe` со страницы Releases.
-2. Перед запуском установки закройте игру.
-3. Запустите WotAURA, выберите LESTA или WG и укажите папку соответствующей игры.
-4. Выберите нужные моды и режим установки.
-5. Для Premium-функций оформите подходящий тариф на [Boosty](https://boosty.to/wotauramodpack), получите доступ к приватной Telegram-группе и запросите ключ у [бота WotAURA](https://t.me/WotAURA_Key_bot). Перед оплатой проверьте условия тарифа и совместимость выбранных модов.
+[Помощь — VK](https://vk.ru/wotauramodpack) · [Новости — Telegram](https://t.me/WotAURAModPack)
 
-Перед изменением игровых файлов установщик сохраняет необходимые данные для восстановления. Это не заменяет вашу личную резервную копию.
+<details>
+<summary>English — download, installation and Premium</summary>
 
-Скачивайте WotAURA ModPack только из этого репозитория. WotAURA — независимый проект, не официальный продукт LESTA или Wargaming.
+WotAURA installs and updates mods for **LESTA** and **WG**. Windows 10/11, 64-bit. Russian and English interface.
 
-## Документы / Documents
+[Download the latest version](https://github.com/lyprot99/WotAURA-ModPack/releases/latest). Run `WotAURA.exe`, choose your game and its folder, close the game and launcher, then install your selected mods.
 
-| | Русский | English |
-|---|---|---|
-| Лицензионное соглашение / License agreement | [RU](LICENSE) | [EN](LICENSE.en.md) |
-| Условия подписки / Subscription terms | [RU](SUBSCRIPTION_TERMS.ru.md) | [EN](SUBSCRIPTION_TERMS.en.md) |
+Free mods do not require Premium. For Premium, review the [Boosty plan](https://boosty.to/wotauramodpack), [subscription terms](SUBSCRIPTION_TERMS.en.md) and mod compatibility before paying. Obtain your key through the [WotAURA bot](https://t.me/WotAURA_Key_bot).
 
-## Поддержка
+[Help — VK](https://vk.ru/wotauramodpack) · [News — Telegram](https://t.me/WotAURAModPack). Include your game, mod and installation ID.
 
-Если возникла ошибка установки, работы мода или активации, обратитесь в сообщество [ВКонтакте](https://vk.ru/wotauramodpack): ссылка также доступна в разделе **«Настройки»** модпака. Укажите игру, название мода и описание проблемы; по возможности приложите скриншот. **Не отправляйте лицензионный ключ.** Новости: [Telegram](https://t.me/WotAURAModPack).
+</details>
 
-## English
+<details>
+<summary>Обновление, восстановление и технические отчёты / Update, recovery and reports</summary>
 
-WotAURA supports LESTA's Mir Tankov and Wargaming's World of Tanks, with separate mod catalogs and files. Choose **LESTA | WG** below the logo and select Russian or English in the sidebar.
+Модпак проверяет игру и поддерживаемую версию. Обновлятор проверяет скачанный файл и запуск приложения; при неудачной проверке восстанавливает прежнюю версию. Во время критических операций нужно дождаться безопасного завершения.
 
-All current original WotAURA Premium mods are available for the supported WG version, including Tundra and Shoot-through. Some free third-party WG mods are still being updated or adapted; unavailable cards are clearly marked. WG Sounds are not available yet. Free mods do not require a Premium subscription.
+Перед изменением игровых файлов сохраняются необходимые данные для восстановления. Это не заменяет вашу личную резервную копию.
 
-Download `WotAURA.exe` from [Releases](https://github.com/lyprot99/WotAURA-ModPack/releases/latest), select your game and its folder, close the game and install your chosen mods. Windows 10/11, 64-bit. Automatic updates verify the download and application startup, restoring the previous version if verification fails. Older versions may be blocked when an update is mandatory.
+The modpack checks game compatibility. Updates verify the downloaded file and application startup, restoring the previous version if verification fails. Wait for critical file operations to finish safely.
 
-Before subscribing on [Boosty](https://boosty.to/wotauramodpack), review the plan, [subscription terms](SUBSCRIPTION_TERMS.en.md) and mod compatibility. For issues, contact our [VK community](https://vk.ru/wotauramodpack); the link is also available in the modpack’s **Settings**. Include the game, mod name and a description. **Do not include your license key.**
+Recovery data is retained before game files change; this does not replace your own backup.
 
-При ошибке установки автоматически отправляется ограниченный технический отчёт: этап, выбранные моды, причина сбоя и результат восстановления. Лицензионные ключи и секреты доступа в отчёт не включаются. Отчёт не означает успешную установку.
+</details>
 
-Installation failures automatically send a bounded technical report: installation stage, selected mods, error details and recovery outcome. License keys and access credentials are excluded. An error report does not count as a successful installation.
+[Лицензия RU](LICENSE) · [License EN](LICENSE.en.md) · [Условия RU](SUBSCRIPTION_TERMS.ru.md) · [Conditions EN](SUBSCRIPTION_TERMS.en.md)
 
-Текущая версия: **2.6.15**.
+WotAURA — независимый проект, не официальный продукт LESTA или Wargaming. Скачивайте модпак только из этого репозитория.
