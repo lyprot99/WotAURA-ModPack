@@ -6,7 +6,7 @@
 
 ## Скачать
 
-**[Скачать WotAURA 2.6.14](https://github.com/lyprot99/WotAURA-ModPack/releases/latest)** · [Что нового — RU](news/2.6.14.ru.md) · [Release news — EN](news/2.6.14.en.md)
+**[Скачать WotAURA 2.6.15](https://github.com/lyprot99/WotAURA-ModPack/releases/latest)** · [Что нового — RU](news/2.6.15.ru.md) · [Release news — EN](news/2.6.15.en.md)
 
 Программа распространяется одним файлом — `WotAURA.exe`.
 
@@ -41,7 +41,7 @@
 
 ## Поддержка
 
-Если возникла ошибка установки, работы мода или активации, откройте **«Поддержка»** в модпаке. Укажите игру, название мода и описание проблемы; по возможности приложите скриншот. **Не отправляйте лицензионный ключ.** Дополнительный контакт: [ВКонтакте](https://vk.ru/wotauramodpack). Новости: [Telegram](https://t.me/WotAURAModPack).
+Если возникла ошибка установки, работы мода или активации, обратитесь в сообщество [ВКонтакте](https://vk.ru/wotauramodpack): ссылка также доступна в разделе **«Настройки»** модпака. Укажите игру, название мода и описание проблемы; по возможности приложите скриншот. **Не отправляйте лицензионный ключ.** Новости: [Telegram](https://t.me/WotAURAModPack).
 
 ## English
 
@@ -51,10 +51,10 @@ All current original WotAURA Premium mods are available for the supported WG ver
 
 Download `WotAURA.exe` from [Releases](https://github.com/lyprot99/WotAURA-ModPack/releases/latest), select your game and its folder, close the game and install your chosen mods. Windows 10/11, 64-bit. Automatic updates verify the download and application startup, restoring the previous version if verification fails. Older versions may be blocked when an update is mandatory.
 
-Before subscribing on [Boosty](https://boosty.to/wotauramodpack), review the plan, [subscription terms](SUBSCRIPTION_TERMS.en.md) and mod compatibility. For issues, open **Support** in the modpack and include the game, mod name and a description. **Do not include your license key.**
+Before subscribing on [Boosty](https://boosty.to/wotauramodpack), review the plan, [subscription terms](SUBSCRIPTION_TERMS.en.md) and mod compatibility. For issues, contact our [VK community](https://vk.ru/wotauramodpack); the link is also available in the modpack’s **Settings**. Include the game, mod name and a description. **Do not include your license key.**
 
 При ошибке установки автоматически отправляется ограниченный технический отчёт: этап, выбранные моды, причина сбоя и результат восстановления. Лицензионные ключи и секреты доступа в отчёт не включаются. Отчёт не означает успешную установку.
 
 Installation failures automatically send a bounded technical report: installation stage, selected mods, error details and recovery outcome. License keys and access credentials are excluded. An error report does not count as a successful installation.
 
-Текущая версия: **2.6.14**.
+Текущая версия: **2.6.15**.

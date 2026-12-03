@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "client_version": "2.6.14",
-  "game_version": "1.46.0.0",
-  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.14/WotAURA.exe",
-  "sha256": "CDF7F1895A0480EAD93420E6B80D42F7EF77CACE6F402DB0C3BEC20B9B88BEF6",
-  "size": 187583488,
+  "client_version": "2.6.15",
+  "game_version": "1.47.0.0",
+  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.15/WotAURA.exe",
+  "sha256": "13E512EE1D456369E4DD7C9F45C7F9FBF425843E470BDC40EE34C329F051E177",
+  "size": 195310080,
   "mandatory": true,
   "changelog": [
-    "Оптимизация модпака. Исправление ошибок."
+    "Обновлено оформление LESTA и WG и экран установки. Исправлен порядок окон при запуске. Улучшена обработка ошибок установки и конфликтов библиотек. Добавлена возможность начать установку заново при утрате файлов восстановления. Уточнены сообщения о подключении и обновлении."
   ]
 }
