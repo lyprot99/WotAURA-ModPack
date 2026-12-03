@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "client_version": "2.6.13",
+  "client_version": "2.6.14",
   "game_version": "1.46.0.0",
-  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.13/WotAURA.exe",
-  "sha256": "5F50C0F2CD00A1E31CDCC678DE59A2BFC0763034AB6D5C8574DF3684CEFA3BB7",
-  "size": 187464704,
+  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.14/WotAURA.exe",
+  "sha256": "CDF7F1895A0480EAD93420E6B80D42F7EF77CACE6F402DB0C3BEC20B9B88BEF6",
+  "size": 187583488,
   "mandatory": true,
   "changelog": [
-    "Оптимизация модпака"
+    "Оптимизация модпака. Исправление ошибок."
   ]
 }
