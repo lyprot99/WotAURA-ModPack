@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "client_version": "2.6.16",
+  "client_version": "2.6.17",
   "game_version": "1.47.0.0",
-  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.16/WotAURA.exe",
-  "sha256": "A825374161B1600C99C591F5478938139E06CC8FB01FD5AE89959340EE9DCCAF",
-  "size": 154328064,
+  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.17/WotAURA.exe",
+  "sha256": "17E01296F6DD31E6D5A680F15F2A41C3466E81A699013EF6589ACCF13D93E6A9",
+  "size": 199399936,
   "mandatory": true,
   "changelog": [
-    "Обновлено оформление LESTA и WG и экран установки. Исправлен порядок окон при запуске. Улучшена обработка ошибок установки и конфликтов библиотек. Добавлена возможность начать установку заново при утрате файлов восстановления. Уточнены сообщения о подключении и обновлении."
+    "В Premium добавлены подвкладки «Бой», «Ангар» и «Разное». Исправлена блокировка полей лицензии после разблокировки, добавлена поддержка озвучки WG и обновлена поддержка новых модов WotAURA."
   ]
 }
