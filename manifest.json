@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "client_version": "2.6.17",
+  "client_version": "2.6.18",
   "game_version": "1.47.0.0",
-  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.17/WotAURA.exe",
-  "sha256": "17E01296F6DD31E6D5A680F15F2A41C3466E81A699013EF6589ACCF13D93E6A9",
-  "size": 199399936,
+  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.18/WotAURA.exe",
+  "sha256": "8A20CDE8893ECA51938DBF9F19A1EEF218D9FC0D17BC8B2FE3850E01AD1E161A",
+  "size": 199392768,
   "mandatory": true,
   "changelog": [
-    "В Premium добавлены подвкладки «Бой», «Ангар» и «Разное». Исправлена блокировка полей лицензии после разблокировки, добавлена поддержка озвучки WG и обновлена поддержка новых модов WotAURA."
+    "Ввод ключа разбит на четыре блока. Модпак проверяет формат до отправки. В обновляторе рядом видны новости, этапы установки и время до запуска"
   ]
 }
