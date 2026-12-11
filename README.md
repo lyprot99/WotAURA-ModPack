@@ -4,7 +4,7 @@
 
 Выбор, установка и обновление модов для **LESTA** и **WG**.
 
-**[⬇ Скачать WotAURA 2.6.19](https://github.com/lyprot99/WotAURA-ModPack/releases/latest)** · [Что нового — RU](news/2.6.19.ru.md) · [What's new — EN](news/2.6.19.en.md)
+**[⬇ Скачать WotAURA 2.6.20](https://github.com/lyprot99/WotAURA-ModPack/releases/latest)** · [Что нового — RU](news/2.6.20.ru.md) · [What's new — EN](news/2.6.20.en.md)
 
 Windows 10/11 · 64-бит · Интерфейс RU / EN
 

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "client_version": "2.6.19",
+  "client_version": "2.6.20",
   "game_version": "1.47.0.0",
-  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.19/WotAURA.exe",
-  "sha256": "25CF9992732472CD5EAF6B985E5CFA15350EF882D52C8DE9404F1527A1BA6C09",
-  "size": 154376704,
+  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.20/WotAURA.exe",
+  "sha256": "6FB4243CD0BE2DA97F79036954175436D49CA6599AA697E17267E2E4F0BD0EFE",
+  "size": 199440896,
   "mandatory": true,
   "changelog": [
-    "Модпак заранее проверяет свободное место и показывает, сколько нужно освободить. Улучшили стабильность загрузки модов."
+    "Модпак и Центры WG и LESTA получили резервное подключение"
   ]
 }
