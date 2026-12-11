@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "client_version": "2.6.18",
+  "client_version": "2.6.19",
   "game_version": "1.47.0.0",
-  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.18/WotAURA.exe",
-  "sha256": "8A20CDE8893ECA51938DBF9F19A1EEF218D9FC0D17BC8B2FE3850E01AD1E161A",
-  "size": 199392768,
+  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.6.19/WotAURA.exe",
+  "sha256": "25CF9992732472CD5EAF6B985E5CFA15350EF882D52C8DE9404F1527A1BA6C09",
+  "size": 154376704,
   "mandatory": true,
   "changelog": [
-    "Ввод ключа разбит на четыре блока. Модпак проверяет формат до отправки. В обновляторе рядом видны новости, этапы установки и время до запуска"
+    "Модпак заранее проверяет свободное место и показывает, сколько нужно освободить. Улучшили стабильность загрузки модов."
   ]
 }
