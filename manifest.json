@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "client_version": "2.9.3",
+  "client_version": "2.9.4",
   "game_version": "1.47.0.0",
-  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.9.3/WotAURA.exe",
-  "sha256": "E65DF5CB7E2634C7B9169F7F94672399BBA6F53F082B01424EF6D3E241782A27",
-  "size": 167528448,
+  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.9.4/WotAURA.exe",
+  "sha256": "EA43B2D080C11B351298E2B6E7DAB6FDF846DB51192E26498E47EBEE524B2C1E",
+  "size": 167564288,
   "mandatory": true,
   "changelog": [
-    "Улучшили подключение и проверку совместимости модов перед установкой."
+    "Улучшили безопасность модпака, исправили переводы и восстановление настроек при удалении."
   ]
 }

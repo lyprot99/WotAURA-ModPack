@@ -4,7 +4,7 @@
 
 Выбор, установка и обновление модов
 
-[**⬇ Скачать WotAURA 2.9.3**](https://github.com/lyprot99/WotAURA-ModPack/releases/latest) · [Что нового — RU](https://github.com/lyprot99/WotAURA-ModPack/blob/main/news/2.9.3.ru.md) · [What's new — EN](https://github.com/lyprot99/WotAURA-ModPack/blob/main/news/2.9.3.en.md)
+[**⬇ Скачать WotAURA 2.9.4**](https://github.com/lyprot99/WotAURA-ModPack/releases/latest) · [Что нового — RU](https://github.com/lyprot99/WotAURA-ModPack/blob/main/news/2.9.4.ru.md) · [What's new — EN](https://github.com/lyprot99/WotAURA-ModPack/blob/main/news/2.9.4.en.md)
 
 Windows 10/11 · 64-бит · Интерфейс RU / EN
 
