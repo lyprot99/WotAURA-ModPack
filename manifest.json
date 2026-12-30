@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "client_version": "2.9.8",
+  "game_version": "1.47.0.0",
+  "download_url": "https://github.com/lyprot99/WotAURA-ModPack/releases/download/v2.9.8/WotAURA.exe",
+  "sha256": "4C2261594FA52DC6DBB7E4AB688E8A5C48CE7A59CC7F9580A5712D4F38F3BF82",
+  "size": 213115904,
+  "mandatory": true,
+  "changelog": [
+    "Установщик теперь показывает, какая папка или файл мешает установке и что делать дальше.",
+    "The installer now shows which file or folder is blocking installation and what to do next."
+  ]
+}
